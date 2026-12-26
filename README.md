@@ -1,2 +1,2 @@
 # hotel-management-system
-Hotel management system built using OOP concepts with HTML, CSS, and JavaScript for booking and management operations.
+A hotel management system built with Java and JavaFX using object-oriented programming concepts. It manages rooms, bookings, and customer information.
